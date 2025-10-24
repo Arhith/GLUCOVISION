@@ -1,0 +1,12 @@
+cv_splits: 5
+models:
+  logreg:
+    C:
+    - 0.1
+    - 1.0
+    - 5.0
+    class_weight: balanced
+    max_iter: 2000
+    type: logistic_regression
+scoring_primary: average_precision
+seed: 42
